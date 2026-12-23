@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@apollo/client": "3.13.9",
-    "@expo/config-plugins": "~10.0.0",
+    "@expo/config-plugins": "~59.0.3",
     "@expo/metro-config": "~0.20.0",
     "@expo/prebuild-config": "~9.0.0",
     "@expo/vector-icons": "^14.1.0",
