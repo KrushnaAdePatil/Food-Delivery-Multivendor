@@ -1,36 +1,22 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Annapurna — Multivendor Food & Pantry Delivery
 
-## Getting Started
+**Annapurna** is a modern, self-contained multivendor food & grocery delivery web application built from scratch with **Next.js (App Router)**, **React**, **TypeScript**, and **Tailwind CSS**.
 
-First, run the development server:
+## Key Features
+- **Discovery & Home (`/`)** — Location picker, cuisine category pills, featured kitchens, coupon copy strip, and bestselling dishes.
+- **Kitchens & Search (`/restaurants`)** — Multi-filter catalog (cuisine, shop type, pure veg, free delivery, sort by rating/speed/fee).
+- **Deals & Coupons (`/deals`)** — Active promo codes (`ANNAPURNA20`, `FEAST60`, `FIRSTBITE`) and discounted kitchens.
+- **Restaurant Menu (`/restaurant/[slug]`)** — Category tabs, veg filter, dish customization modal (portion variants, add-ons, cooking notes), favorites.
+- **Cart Drawer & Checkout (`/checkout`)** — Delivery vs. pickup, saved addresses, partner tip, coupon validation, and UPI/Card/Wallet/COD options.
+- **Live Order Tracking (`/order/[id]`)** — Step-by-step interactive timeline, rider card, receipt, and status simulation.
+- **Customer Profile (`/profile`)** — Order history with reorder, address CRUD, favorites, Annapurna Wallet top-up, and vouchers.
+- **Admin Dashboard (`/admin`)** — Live KPIs, weekly revenue trend, order queue status management, partner kitchen toggles, and coupon creation.
+- **Supporting Pages** — `/rider` (partner onboarding), `/about`, `/help` (FAQ + contact form), `/privacy`, `/terms`, and custom 404 page.
 
+## Local Development
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+All state persists locally in your browser via `localStorage` (`annapurna_state_v1`) with zero external backend required.
