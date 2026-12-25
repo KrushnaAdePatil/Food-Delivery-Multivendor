@@ -1,6 +1,5 @@
 import React from "react";
 import Link from "next/link";
-import { BrandLogo } from "./Navbar";
 
 export function Footer() {
   return (
@@ -36,12 +35,12 @@ export function Footer() {
         </div>
 
         <div>
-          <h4 className="font-semibold text-white text-sm mb-3">Account</h4>
+          <h4 className="font-semibold text-white text-sm mb-3">Account &amp; Help</h4>
           <ul className="space-y-2 text-sm text-[#B8ABA0]">
             <li><Link href="/profile" className="hover:text-white transition-colors">Orders &amp; History</Link></li>
-            <li><Link href="/profile?tab=addresses" className="hover:text-white transition-colors">Saved Addresses</Link></li>
             <li><Link href="/profile?tab=wallet" className="hover:text-white transition-colors">Annapurna Wallet</Link></li>
-            <li><Link href="/profile?tab=vouchers" className="hover:text-white transition-colors">Vouchers</Link></li>
+            <li><Link href="/help" className="hover:text-white transition-colors">Help &amp; FAQ</Link></li>
+            <li><Link href="/rider" className="hover:text-white transition-colors">Ride With Us</Link></li>
           </ul>
         </div>
 
@@ -49,8 +48,9 @@ export function Footer() {
           <h4 className="font-semibold text-white text-sm mb-3">Platform</h4>
           <ul className="space-y-2 text-sm text-[#B8ABA0]">
             <li><Link href="/admin" className="hover:text-white transition-colors">Admin Dashboard</Link></li>
-            <li><span className="text-[#8E8175]">Partner Kitchens (7 Active)</span></li>
-            <li><span className="text-[#8E8175]">Support: care@annapurna.local</span></li>
+            <li><Link href="/about" className="hover:text-white transition-colors">About Annapurna</Link></li>
+            <li><Link href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link></li>
+            <li><Link href="/terms" className="hover:text-white transition-colors">Terms of Service</Link></li>
           </ul>
         </div>
       </div>
